@@ -1,0 +1,119 @@
+EXPLORE MOMENTS (GALLERY) PAGE CONTENT
+
+Main Heading: "Explore Moments"
+Subtitle: "Discover the vibrant life at OB365 through our gallery of memories, celebrations, achievements, and creative expressions."
+
+Gallery Categories:
+- All Moments (245 photos)
+- Academic Events (56 photos)
+- Sports Day (48 photos)
+- Cultural Programs (67 photos)
+- Celebrations (42 photos)
+- Field Trips (32 photos)
+
+Photo Albums:
+
+1. ANNUAL SPORTS DAY 2024:
+Date: March 15, 2024
+Images: 48 photos
+Description: "Highlights from our annual sports day featuring track events, team sports, and award ceremonies."
+
+2. SCIENCE EXHIBITION 2024:
+Date: February 20, 2024
+Images: 35 photos
+Description: "Students showcasing innovative science projects and experiments."
+
+3. CULTURAL FESTIVAL 2024:
+Date: January 26, 2024
+Images: 67 photos
+Description: "Celebrating diversity through music, dance, and theatrical performances."
+
+4. GRADUATION CEREMONY 2024:
+Date: March 25, 2024
+Images: 42 photos
+Description: "Celebrating the achievements of our graduating class of 2024."
+
+5. EDUCATIONAL TRIP TO SCIENCE MUSEUM:
+Date: February 10, 2024
+Images: 28 photos
+Description: "Students exploring interactive exhibits and learning through hands-on experiences."
+
+6. ART & CRAFT EXHIBITION:
+Date: January 15, 2024
+Images: 45 photos
+Description: "Showcasing creative talents of our students through various art forms."
+
+Featured Videos:
+
+1. "Annual Day Performance 2024"
+Duration: 12:45 minutes
+Views: 2.3K
+Date: March 20, 2024
+
+2. "Sports Day Highlights"
+Duration: 8:32 minutes
+Views: 1.8K
+Date: March 16, 2024
+
+3. "Science Project Presentations"
+Duration: 15:20 minutes
+Views: 1.2K
+Date: February 22, 2024
+
+4. "Student Art Corner Showcase"
+Duration: 6:18 minutes
+Views: 950
+Date: January 18, 2024
+
+Student Art Corner:
+
+1. "NATURE'S SYMPHONY"
+Artist: Sarah Johnson, Grade 10
+Type: Watercolor Painting
+Description: "A beautiful landscape painting depicting the harmony between nature and wildlife."
+
+2. "DREAMS OF TOMORROW"
+Artist: Arjun Patel, Grade 9
+Type: Digital Art
+Description: "A futuristic vision of technology and humanity working together."
+
+3. "THE JOURNEY WITHIN"
+Artist: Priya Sharma, Grade 11
+Type: Poetry
+Description: "A heartfelt poem about self-discovery and personal growth during teenage years."
+
+4. "UNITY IN DIVERSITY"
+Artist: Rahul Kumar, Grade 8
+Type: Mixed Media
+Description: "An artistic representation of cultural diversity and acceptance."
+
+Gallery Features:
+- Interactive masonry grid layout for photo browsing
+- Search functionality to find specific events or moments
+- Category filters for easy navigation
+- Full-screen image viewing with detailed captions
+- Social sharing options for favorite memories
+- Like and comment features for community engagement
+- Download options for high-resolution images (with permission)
+- Video gallery with play counters and duration display
+- Student artwork section highlighting creative talents
+- Annual collections organized by academic year
+- Event-based albums with comprehensive coverage
+- Mobile-responsive design for viewing on all devices
+
+Navigation Instructions:
+- Click on category buttons to filter content by event type
+- Use search bar to find specific events, dates, or keywords
+- Click on album covers to view full photo collections
+- Use arrow keys or on-screen buttons to navigate through images
+- Click outside modal or close button to exit full-screen view
+- Share favorite moments on social media platforms
+- Submit artwork for consideration in Student Art Corner
+- Subscribe to gallery updates for new content notifications
+
+Gallery Policies:
+- All photos are school property and used with permission
+- Student privacy is maintained with appropriate consents
+- High-resolution downloads available for authorized users
+- Content updated regularly with new events and activities
+- Community guidelines apply for comments and interactions

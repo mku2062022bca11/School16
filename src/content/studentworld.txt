@@ -1,0 +1,104 @@
+STUDENT WORLD PAGE CONTENT
+
+Main Heading: "Student World"
+Subtitle: "Your personalized learning hub with timetables, resources, assignments, and everything you need for academic success."
+
+Student Login Section:
+- Heading: "Student Login"
+- Subtitle: "Access your personalized dashboard"
+- Username Label: "Student ID / Username"
+- Password Label: "Password"
+- Login Button: "Login to Dashboard"
+- Remember Me: "Remember me"
+- Forgot Password: "Forgot password?"
+- Help Text: "Need help? Contact IT Support"
+
+Class Timetable:
+Daily schedule includes subjects, teachers, room numbers, and timings from 8:00 AM to 3:00 PM across Monday to Friday.
+
+Sample Monday Schedule:
+- 8:00-8:45: Mathematics - Ms. Sarah Johnson - Room 201
+- 8:45-9:30: English - Mr. David Wilson - Room 105
+- 9:30-10:15: Science - Dr. Priya Sharma - Lab 1
+- 10:15-10:30: Break
+- 10:30-11:15: Social Studies - Ms. Rachel Green - Room 302
+- 11:15-12:00: Computer Science - Mr. Alex Chen - Computer Lab
+- 12:00-12:45: Physical Education - Coach Martin - Sports Ground
+- 12:45-1:30: Lunch Break
+- 1:30-2:15: Art & Craft - Ms. Lisa Brown - Art Studio
+- 2:15-3:00: Music - Mr. James Taylor - Music Room
+
+Downloadable Study Materials:
+1. Mathematics - "Algebra Fundamentals" - Grade 8 - 2.4 MB PDF
+2. Science - "Cell Structure and Functions" - Grade 7 - 3.1 MB PDF
+3. English - "Grammar and Composition" - Grade 9 - 1.8 MB PDF
+4. Social Studies - "Indian History - Mughal Empire" - Grade 8 - 4.2 MB PDF
+5. Computer Science - "Introduction to Programming" - Grade 10 - 2.9 MB PDF
+6. Hindi - "Kavita Sangrah" - Grade 7 - 1.5 MB PDF
+
+E-Learning Tools:
+
+1. GOOGLE CLASSROOM:
+Description: "Access assignments, submit homework, and collaborate with teachers"
+URL: classroom.google.com
+
+2. KHAN ACADEMY:
+Description: "Personalized learning dashboard with practice exercises"
+URL: khanacademy.org
+
+3. BYJU'S LEARNING:
+Description: "Interactive video lessons and adaptive learning"
+URL: byjus.com
+
+4. VEDANTU:
+Description: "Live online tutoring and doubt clearing sessions"
+URL: vedantu.com
+
+5. UNACADEMY:
+Description: "Comprehensive courses and test preparation"
+URL: unacademy.com
+
+6. DUOLINGO:
+Description: "Language learning made fun and interactive"
+URL: duolingo.com
+
+Results & Announcements:
+
+1. "Mid-term Examination Results - Grade 8" - February 15, 2024
+"Mid-term examination results for Grade 8 students are now available."
+
+2. "Annual Sports Day Winners" - February 10, 2024
+"Congratulations to all winners of the Annual Sports Day 2024."
+
+3. "Science Project Exhibition Results" - February 8, 2024
+"Results of the Inter-School Science Project Exhibition announced."
+
+4. "Monthly Assessment - January 2024" - February 1, 2024
+"January monthly assessment results available for all grades."
+
+Parent Resources:
+
+1. PARENT PORTAL LOGIN:
+"Access your child's academic progress and reports"
+
+2. FEE PAYMENT GATEWAY:
+"Pay school fees online securely"
+
+3. PARENT-TEACHER MEETING:
+"Schedule appointments with teachers"
+
+4. TRANSPORT TRACKING:
+"Real-time school bus location tracking"
+
+5. GRIEVANCE PORTAL:
+"Submit and track complaints or suggestions"
+
+6. SCHOOL CALENDAR:
+"View important dates and events"
+
+Login Instructions:
+- Students can access their personalized dashboard using their Student ID and password
+- The portal provides access to timetables, assignments, study materials, and results
+- Parents can access separate portal for tracking child's progress
+- For technical support, contact IT Help Desk during school hours
+- Password reset facility available for forgotten credentials

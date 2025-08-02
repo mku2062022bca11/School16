@@ -1,0 +1,128 @@
+CURRICULUM (ACADEMICS) PAGE CONTENT
+
+Main Heading: "Academic Excellence"
+Subtitle: "Our comprehensive curriculum designed to nurture intellectual curiosity, critical thinking, and lifelong learning in every student."
+
+Academic Goals:
+
+1. CRITICAL THINKING:
+"Develop analytical and problem-solving skills through inquiry-based learning"
+
+2. GLOBAL COMPETENCE:
+"Foster international mindedness and cultural awareness"
+
+3. DIGITAL LITERACY:
+"Integrate technology effectively in learning and communication"
+
+4. LEADERSHIP SKILLS:
+"Cultivate confidence, responsibility, and collaborative abilities"
+
+Curriculum Streams:
+
+CBSE (Central Board of Secondary Education):
+Description: "The most recognized curriculum in India, preparing students for national competitive exams"
+Features:
+- NCERT curriculum aligned with national standards
+- Comprehensive assessment and evaluation system
+- Strong foundation in Mathematics and Sciences
+- Regular board examinations in classes 10 and 12
+Core Subjects: English, Hindi, Mathematics, Science, Social Studies, Computer Science
+
+ICSE (Indian Certificate of Secondary Education):
+Description: "Comprehensive curriculum focusing on practical knowledge and application"
+Features:
+- Detailed syllabus with emphasis on English proficiency
+- Practical and theoretical knowledge balance
+- Internal assessment and board examinations
+- Strong focus on analytical and research skills
+Core Subjects: English, Hindi, Mathematics, Physics, Chemistry, Biology, History, Geography
+
+IB (International Baccalaureate):
+Description: "Globally recognized program preparing students for international universities"
+Features:
+- Inquiry-based learning approach
+- Theory of Knowledge (TOK) component
+- Extended Essay and CAS requirements
+- International perspective and multilingualism
+Core Subjects: Language A, Language B, Mathematics, Sciences, Individuals & Societies, Arts
+
+Teaching Methodology:
+
+1. EXPERIENTIAL LEARNING:
+"Hands-on activities and real-world applications"
+
+2. TECHNOLOGY INTEGRATION:
+"Smart boards, tablets, and digital resources"
+
+3. COLLABORATIVE LEARNING:
+"Group projects and peer-to-peer learning"
+
+4. ASSESSMENT FOR LEARNING:
+"Continuous evaluation and personalized feedback"
+
+Level-wise Curriculum:
+
+PRIMARY SCHOOL (Grades 1-5):
+- English Language Arts: Reading, writing, speaking, and listening skills
+- Mathematics: Number sense, basic operations, and problem-solving
+- Science Exploration: Basic scientific concepts through observation and experimentation
+- Social Studies: Community, culture, and basic geography
+- Arts & Crafts: Creative expression through various art forms
+- Physical Education: Physical fitness and motor skills development
+
+MIDDLE SCHOOL (Grades 6-8):
+- English Literature: Advanced reading comprehension and writing skills
+- Mathematics: Algebra, geometry, and advanced problem-solving
+- Physics: Fundamental principles of matter and energy
+- Chemistry: Basic chemical reactions and laboratory work
+- Biology: Life sciences and environmental awareness
+- History: World civilizations and cultural development
+- Geography: Earth sciences and global perspectives
+- Computer Science: Programming basics and digital literacy
+
+SENIOR SCHOOL (Grades 9-12):
+- Advanced English: Literature analysis and advanced composition
+- Pure Mathematics: Calculus, statistics, and advanced mathematical concepts
+- Physics: Mechanics, thermodynamics, and modern physics
+- Chemistry: Organic, inorganic, and physical chemistry
+- Biology: Advanced life sciences and biotechnology
+- Economics: Micro and macroeconomics principles
+- Business Studies: Entrepreneurship and business management
+- Computer Science: Advanced programming and data structures
+
+Academic Calendar 2024-25:
+- New Session Begins: April 1, 2024
+- Mid-term Examinations: September 15-30, 2024
+- Annual Examinations: March 1-20, 2025
+
+After-School Enrichment Programs:
+
+1. CODING & ROBOTICS:
+Description: "Python, JavaScript, Arduino programming, and AI fundamentals"
+Duration: 2 hours/week
+Age Group: Grades 6-12
+
+2. FOREIGN LANGUAGES:
+Description: "French, Spanish, German, and Mandarin Chinese"
+Duration: 3 hours/week
+Age Group: Grades 3-12
+
+3. THEATRE ARTS:
+Description: "Drama, public speaking, and performance skills"
+Duration: 2 hours/week
+Age Group: Grades 1-12
+
+4. MUSIC ACADEMY:
+Description: "Classical, contemporary music, and instrument training"
+Duration: 2 hours/week
+Age Group: All grades
+
+5. CHESS CLUB:
+Description: "Strategic thinking and competitive chess training"
+Duration: 1.5 hours/week
+Age Group: Grades 2-12
+
+6. ENVIRONMENTAL CLUB:
+Description: "Sustainability projects and environmental awareness"
+Duration: 2 hours/week
+Age Group: Grades 4-12

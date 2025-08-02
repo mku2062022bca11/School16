@@ -1,0 +1,103 @@
+HELPDESK (FAQ) PAGE CONTENT
+
+Main Heading: "HelpDesk"
+Subtitle: "Find answers to frequently asked questions about academics, attendance, discipline policies, and general school operations."
+
+Quick Stats:
+- Total FAQs: 15+
+- Categories: 4
+- Average Response Time: 24hrs
+- Support Satisfaction: 98%
+
+FAQ Categories:
+- All Topics (15 questions)
+- Academic (5 questions)
+- Attendance (3 questions)
+- Discipline (4 questions)
+- General (3 questions)
+
+ATTENDANCE CATEGORY:
+
+Q1: What is the minimum attendance requirement for students?
+A: Students must maintain a minimum of 85% attendance throughout the academic year. This is mandatory for promotion to the next grade and for appearing in final examinations. Attendance is calculated based on the number of working days in the academic session.
+
+Q2: How do I apply for leave for my child?
+A: Leave applications must be submitted through the school portal or by sending a written application to the class teacher. For planned leave (more than 3 days), prior approval is required. Medical leave requires a doctor's certificate. Emergency leave can be applied retrospectively within 48 hours.
+
+Q3: What happens if my child has medical issues affecting attendance?
+A: Students with chronic medical conditions can apply for medical consideration. Submit medical certificates from a registered physician along with a written request to the Principal. The school may provide alternative arrangements like online classes or extended deadlines for assignments.
+
+ACADEMIC CATEGORY:
+
+Q4: What is the school's policy on retest/makeup examinations?
+A: Retests are allowed only in exceptional circumstances such as serious illness or family emergencies. Students must apply within 7 days of the missed examination with proper documentation. A retest fee of ₹500 per subject applies. Maximum one retest per subject per semester is allowed.
+
+Q5: How are grades calculated and what is the grading system?
+A: Our school follows CBSE grading system with grades A1, A2, B1, B2, C1, C2, D1, D2, and E. Internal assessment (20%) + Term exams (80%) = Final grade. Internal assessment includes class tests, assignments, projects, and participation. Grade point average is calculated for overall performance.
+
+Q6: What support is available for students struggling academically?
+A: We offer remedial classes, peer tutoring, counseling sessions, and personalized learning plans. Teachers provide extra attention during doubt-clearing sessions. Parents are regularly updated about progress. Special educator support is available for students with learning differences.
+
+Q7: How can students access their academic records and reports?
+A: Academic records are available through the student portal. Report cards are issued at the end of each term and can be downloaded from the portal. Physical copies are provided during parent-teacher meetings. Academic transcripts for higher education can be requested from the office.
+
+Q8: What is the homework and assignment policy?
+A: Homework is designed to reinforce classroom learning. Primary students: 30-45 minutes daily. Middle school: 1-1.5 hours daily. Senior school: 2-3 hours daily. Assignments must be submitted on time. Late submissions result in grade deduction. Weekend homework is minimal to ensure work-life balance.
+
+DISCIPLINE CATEGORY:
+
+Q9: What are the school's discipline guidelines and code of conduct?
+A: Students must maintain respectful behavior, follow dress code, use appropriate language, and respect school property. Mobile phones must be switched off during school hours. Bullying, cheating, or aggressive behavior is strictly prohibited. Discipline actions range from warnings to suspension based on severity.
+
+Q10: What is the uniform policy and dress code?
+A: School uniform is mandatory on all working days. Summer uniform: White shirt, grey trousers/skirt, school tie, black shoes. Winter: Additional school blazer/sweater. Sports uniform for PE classes. Hair should be neat and tidy. Minimal jewelry allowed. Uniform can be purchased from authorized vendors.
+
+Q11: How does the school handle bullying and harassment?
+A: Zero tolerance policy for bullying. Immediate investigation upon complaint. Counseling for both victim and perpetrator. Parents are informed and involved in resolution. Serious cases may result in suspension. Anonymous reporting system available. Regular anti-bullying workshops conducted.
+
+Q12: What items are prohibited on school premises?
+A: Prohibited items include: weapons, tobacco products, alcohol, drugs, inappropriate material, expensive jewelry, electronic games, and non-educational electronic devices. Mobile phones must be in silent mode. Confiscated items will be returned to parents only.
+
+GENERAL CATEGORY:
+
+Q13: How does the school transport system work?
+A: School buses cover major residential areas with designated stops. GPS tracking available for safety. Trained drivers and conductors ensure student safety. Transport fee is charged annually. Route changes require one month notice. Emergency contact system in place for delays.
+
+Q14: What meals are provided in the school cafeteria?
+A: Nutritious vegetarian and non-vegetarian meals available. Weekly menu displayed on notice board and portal. Special dietary requirements accommodated with prior notice. Outside food not allowed for safety reasons. Monthly meal plans available at subsidized rates.
+
+Q15: How does the lost and found system work?
+A: Lost items should be reported to the office immediately. Found items are kept in the lost and found section for 30 days. Items can be claimed with proper identification. Valuable items like watches, phones are kept separately. Unclaimed items are donated to charity after the retention period.
+
+Additional Support Options:
+
+CONTACT SUPPORT:
+"Get direct help from our support team"
+Action: "Contact Us"
+
+STUDENT HANDBOOK:
+"Download comprehensive school policies"
+Action: "Download PDF"
+
+SCHEDULE MEETING:
+"Book an appointment with administration"
+Action: "Book Now"
+
+Search Functionality:
+Users can search FAQs by:
+- Keywords in questions and answers
+- Category tags
+- Specific policy terms
+- Common phrases and topics
+
+Help Features:
+- Expandable FAQ format with click-to-view answers
+- Category filtering for focused browsing
+- Search bar for quick information retrieval
+- Related questions suggestions
+- Print-friendly format for offline reference
+- Mobile-responsive design for all devices
+- Regular updates with new questions and policies
+- Direct contact options for unresolved queries
+- Feedback system for FAQ improvement
+- Multi-language support for diverse users

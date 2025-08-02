@@ -1,0 +1,135 @@
+REACH US (CONTACT) PAGE CONTENT
+
+Main Heading: "Reach Us"
+Subtitle: "We're here to help! Get in touch with us for admissions, inquiries, or any information about OB365 International School."
+
+Contact Information:
+
+PHONE NUMBERS:
+Primary: +91 98765 43210
+Admissions: +91 98765 43211
+Action: "Call Now"
+
+EMAIL ADDRESSES:
+General: info@silveroakschool.edu
+Admissions: admissions@silveroakschool.edu
+Action: "Send Email"
+
+SCHOOL ADDRESS:
+Line 1: 123 Education Lane
+Line 2: Knowledge City, KC 12345
+Action: "Get Directions"
+
+OFFICE HOURS:
+Weekdays: Mon - Fri: 8:00 AM - 5:00 PM
+Weekend: Sat: 9:00 AM - 2:00 PM
+Action: "Plan Visit"
+
+Contact Form Fields:
+- Full Name (Required)
+- Email Address (Required)
+- Inquiry Category (Required) - Dropdown options:
+  * Admissions Inquiry
+  * Academic Information
+  * Fee Related Query
+  * Transportation
+  * Extracurricular Activities
+  * Grievance/Complaint
+  * Feedback/Suggestion
+  * Other
+- Message (Required) - Text area for detailed inquiry
+
+Visiting Hours Schedule:
+- Monday - Friday: 8:00 AM - 5:00 PM (Open)
+- Saturday: 9:00 AM - 2:00 PM (Open)
+- Sunday: Closed
+- Public Holidays: Closed
+
+Quick Links:
+
+1. CAREERS:
+Title: "Careers"
+Description: "Join our teaching and administrative team"
+Link: "#careers"
+
+2. MEDIA INQUIRIES:
+Title: "Media Inquiries"
+Description: "Press releases and media information"
+Link: "#media"
+
+3. ALUMNI NETWORK:
+Title: "Alumni Network"
+Description: "Connect with our alumni community"
+Link: "#alumni"
+
+Social Media Links:
+- Facebook: facebook.com/silveroakschool 📘
+- Twitter: twitter.com/silveroakschool 🐦
+- Instagram: instagram.com/silveroakschool 📷
+- YouTube: youtube.com/silveroakschool 📺
+- LinkedIn: linkedin.com/company/silveroakschool 💼
+
+Live Chat Support Information:
+Status: "Support Team Online"
+Availability: "Mon-Fri 8AM-5PM"
+Sample Message: "Hello! How can we help you today? Our team is ready to assist with admissions, academics, or any other questions."
+Response Time: "Typically replies within 5 minutes"
+Action Button: "Start Live Chat"
+
+Map Information:
+Location: 123 Education Lane, Knowledge City, KC 12345
+Interactive Map: Embedded Google Maps or similar service
+Features: 
+- Directions and navigation
+- Nearby landmarks and transportation
+- Parking information
+- Campus layout overview
+
+Department-wise Contact:
+
+ADMISSIONS OFFICE:
+Phone: +91 98765 43211
+Email: admissions@silveroakschool.edu
+Timing: Mon-Sat 9:00 AM - 4:00 PM
+
+ACADEMIC OFFICE:
+Phone: +91 98765 43212
+Email: academics@silveroakschool.edu
+Timing: Mon-Fri 8:30 AM - 4:30 PM
+
+FINANCE OFFICE:
+Phone: +91 98765 43213
+Email: finance@silveroakschool.edu
+Timing: Mon-Fri 9:00 AM - 3:00 PM
+
+TRANSPORT OFFICE:
+Phone: +91 98765 43214
+Email: transport@silveroakschool.edu
+Timing: Mon-Fri 7:00 AM - 6:00 PM
+
+Emergency Contact:
+24/7 Emergency Helpline: +91 98765 43999
+For urgent situations during non-office hours
+
+Additional Services:
+- Campus tours available by appointment
+- Virtual school tours available online
+- Multilingual support (English, Hindi, local languages)
+- Accessibility support for differently-abled visitors
+- Parking facilities available on campus
+- Visitor registration required for security purposes
+
+Response Commitment:
+- Email inquiries: Response within 24 hours
+- Phone calls: Immediate assistance during office hours
+- Contact form submissions: Response within 48 hours
+- Live chat: Real-time support during available hours
+- Urgent matters: Same-day response guaranteed
+
+Visit Guidelines:
+- Prior appointment recommended for campus tours
+- Valid ID required for all visitors
+- Visitor badges must be worn on campus
+- Children must be accompanied by adults
+- Photography permissions required for promotional use
+- Health and safety protocols to be followed
